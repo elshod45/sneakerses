@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  background: #111;
+  color: #fff;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #0a0a0a;
+}
+header .logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff6f61;
+}
+header ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+header ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+header ul li a:hover {
+  color: #ff6f61;
+}
+
+/* Hero */
+#hero {
+  height: 80vh;
+  background: url("https://i.imgur.com/OdL0XPt.jpg") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+#hero h1 {
+  font-size: 48px;
+  text-shadow: 0 0 20px #ff6f61;
+}
+#hero p {
+  font-size: 20px;
+  margin: 10px 0;
+  text-shadow: 0 0 10px #000;
+}
+#hero .btn {
+  padding: 12px 28px;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+#hero .btn:hover {
+  background: #e65b50;
+  transform: scale(1.05);
+}
+
+/* Sneakers Section */
+#sneakers {
+  padding: 60px 0;
+}
+#sneakers h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #ff6f61;
+}
+.sneakers-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.sneaker-card {
+  background: #1a1a1a;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #000;
+}
+.sneaker-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.sneaker-card h3 {
+  margin: 15px 0 5px;
+}
+.sneaker-card p {
+  color: #888;
+}
+.sneaker-card:hover {
+  box-shadow: 0 0 20px #ff6f61;
+  transform: translateY(-5px);
+}
+
+/* Collections Section */
+#collections {
+  padding: 60px 0;
+  background: #111;
+}
+#collections h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #ff6f61;
+}
+.collection-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.collection-card {
+  background: #1a1a1a;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+.collection-card:hover {
+  box-shadow: 0 0 20px #ff6f61;
+  transform: scale(1.02);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a0a0a;
+  color: #888;
+  margin-top: 40px;
+}
+/* 500px dan past uchun responsive */
+@media (max-width: 500px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+  header ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  #hero h1 {
+    font-size: 32px;
+  }
+  #hero p {
+    font-size: 16px;
+  }
+  #hero .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  .sneaker-card,
+  .collection-card {
+    width: 90%;
+    max-width: 300px;
+    padding: 15px;
+  }
+}
+
+/* 350px dan past uchun mini ekranlar */
+@media (max-width: 350px) {
+  #hero h1 {
+    font-size: 24px;
+  }
+  #hero p {
+    font-size: 14px;
+  }
+  #hero .btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  .sneaker-card h3,
+  .collection-card h3 {
+    font-size: 16px;
+  }
+  .sneaker-card p {
+    font-size: 12px;
+  }
+}
+
+/* 250px dan past uchun eng kichik telefonlar */
+@media (max-width: 250px) {
+  #hero h1 {
+    font-size: 20px;
+  }
+  #hero p {
+    font-size: 12px;
+  }
+  #hero .btn {
+    padding: 6px 12px;
+    font-size: 10px;
+  }
+  .sneaker-card h3,
+  .collection-card h3 {
+    font-size: 14px;
+  }
+  .sneaker-card p {
+    font-size: 10px;
+  }
+}
